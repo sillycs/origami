@@ -1,0 +1,6 @@
+windows/*.exe
+android/*.idsig
+backup_before_online/
+backup_online_v1/
+server/
+*.bat
